@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./Images/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="header">
+            <h1 class="heading">Github Finder</h1>
+            <div class="btn">
+                <p id="mode">DARK</p>
+                <div>
+                    <img id="modeIcon" src="./Images/moon-icon.svg" alt="mode">
+                </div>
+            </div>
+        </div>
+        <div class="searchBox">
+            <input 
+                type="text"
+                id="input"
+                placeholder="Enter a Github username..."
+                required
+                autofocus
+            />
+            <div class="error">
+              <p id="noResults">no search results</p>
+            </div>
+            <button id="searchBtn">
+                Search
+            </button>
+        </div>
+        <div class="profile">
+            <div class="top-Profile">
+                <img id="image" loading="lazy"/>
+                <div class="profileInfo">
+                    <div class="nameInfo">
+                    <h2 id="Naam"></h2>
+                    <a 
+                        href=""
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="userName"
+                    ></a>
+                </div>
+                <p id="date"></p>
+                </div>
+            </div>
+            
+                <p id="bio"></p>
+            <div class="stats">
+                <div class="profileStats">
+                    <span class="title">Repos</span>
+                    <a id="repos"></a>
+                </div>
+                <div class="profileStats">
+                    <span class="title">Followers</span>
+                    <a id="followers"></a>
+                </div>
+                <div class="profileStats">
+                    <span class="title">Following</span>
+                    <a id="following"></a>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="data1">
+                    <div class="location">
+                        <div class="icons">
+                            <img src="./Images/location-icon.svg" alt=""/>
+                        </div>
+                        <a id="locations"></a>
+                    </div>
+                    <div class="twitter">
+                        <div class="icons">
+                            <img src="./Images/twitter-icon.svg" alt=""/>
+                        </div>
+                        <a id="twitter"></a>
+                    </div>
+                </div>
+                <div class="data1">
+                    <div class="link">
+                        <div class="icons">
+                            <img src="./Images/website-icon.svg" alt=""/>
+                        </div>
+                        <a id="website"></a>
+                    </div>
+                    <div class="building">
+                        <div class="icons">
+                            <img src="./Images/company-icon.svg" alt=""/>
+                        </div>
+                        <a id="company"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+        <script src="script.js"></script>
+</body>
+</html>
